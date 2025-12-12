@@ -576,7 +576,7 @@ void loop() {
   }
   
   // ====== CAPTEURS (60s) ======
-  if (currentTime - lastSensorSend >= 60000 || lastSensorSend == 0) {
+  if (currentTime - lastSensorSend >= 5000 || lastSensorSend == 0) {
     
     float co2 = 400;
     float temperature = 22.0;
